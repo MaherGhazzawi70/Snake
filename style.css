@@ -1,0 +1,37 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(320deg,rgba(255, 0, 111, 1) 0%, rgba(0, 119, 255, 1) 100%);
+    width: 100%;
+    min-height: 100vh;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.score-part{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 40px;
+}
+.score-parts{
+    text-align: center;
+    font-size: 2rem;
+}
+#canvas-game{
+    background: rgba(0, 0, 0, 0.616);
+    margin-left: 60px;
+    
+}
+#food{
+    height: 20px;
+    width: 20px;
+    opacity: 0;
+    transition: 0.5s ease;
+}
+#food.active{
+    opacity: 1;
+}
