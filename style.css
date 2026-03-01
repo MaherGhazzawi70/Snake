@@ -12,26 +12,25 @@ body{
     align-items: center;
     justify-content: center;
 }
-.score-part{
-    display: grid;
-    grid-template-columns: 33% 33% 33%;
-    gap: 40px;
-}
-.score-parts{
+#gameContainer{
     text-align: center;
-    font-size: 2rem;
 }
-#canvas-game{
-    background: rgba(0, 0, 0, 0.616);
-    margin-left: 60px;
-    
+#GameBoard{
+    border: 3px solid black;
+    color: whitesmoke;
 }
-#food{
-    height: 20px;
-    width: 20px;
-    opacity: 0;
-    transition: 0.5s ease;
+#score{
+    font-family: 'Segoe UI', Tahoma;
+    font-size: 100px;
 }
-#food.active{
-    opacity: 1;
+#resetBtn{
+   font-family: 'Segoe UI', Tahoma;
+   font-size: 1.5rem;
+   width: 100px;
+   cursor: pointer;
+   height: 50px;
+   border-radius: 5px;
+   text-align: center;
+   border: 3px solid;
+
 }
